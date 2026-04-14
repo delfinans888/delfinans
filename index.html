@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Деловые Финансы | Управление образовательными проектами</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #e5e5e5;
+            scroll-behavior: smooth;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .gold-text {
+            background: linear-gradient(to right, #d4af37, #fcf6ba, #d4af37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-gold {
+            background: linear-gradient(135deg, #d4af37 0%, #b8860b 100%);
+        }
+        .card-glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            transition: all 0.3s ease;
+        }
+        .card-glass:hover {
+            border-color: rgba(212, 175, 55, 0.5);
+            transform: translateY(-5px);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at center, rgba(184, 134, 11, 0.12) 0%, rgba(10, 10, 10, 1) 75%);
+        }
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        .logo-container img {
+            max-height: 54px;
+            width: auto;
+            object-fit: contain;
+        }
+        /* Кнопка "Наверх" */
+        #back-to-top {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        #back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <!-- Кнопка Наверх -->
+    <a href="#top" id="back-to-top" class="fixed bottom-8 right-8 z-[60] bg-gold p-3 rounded-full text-black shadow-2xl hover:scale-110 transition-transform">
+        <i data-lucide="arrow-up" class="w-6 h-6"></i>
+    </a>
+
+    <!-- Навигация -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="logo-container">
+                    <img src="логотип.png" alt="Деловые Финансы" onerror="this.src='https://via.placeholder.com/60x60?text=ДФ'">
+                </div>
+                <div class="flex flex-col justify-center">
+                    <span class="block text-[11px] font-black tracking-[0.25em] uppercase gold-text leading-tight">Деловые</span>
+                    <span class="block text-[11px] font-black tracking-[0.25em] uppercase gold-text leading-tight">Финансы</span>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#about" class="text-[10px] uppercase font-bold tracking-[0.2em] hover:text-amber-500 transition-colors">О курсе</a>
+                <a href="#program" class="text-[10px] uppercase font-bold tracking-[0.2em] hover:text-amber-500 transition-colors">Программа</a>
+                <a href="#contacts" class="text-[10px] uppercase font-bold tracking-[0.2em] hover:text-amber-500 transition-colors">Контакты</a>
+                <a href="mailto:delfinans1@mail.ru" class="bg-gold px-6 py-2 rounded-full text-black text-[10px] font-black uppercase tracking-widest hover:opacity-90 transition-opacity shadow-lg shadow-amber-500/20">Записаться</a>
+            </div>
+            <!-- Мобильное меню (иконка) -->
+            <div class="md:hidden text-amber-500">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-24 hero-gradient overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-5 gap-12 items-center relative z-10">
+            <div class="md:col-span-3">
+                <span class="inline-block px-4 py-1 rounded-full border border-amber-500/30 text-amber-500 text-[10px] font-black uppercase tracking-[0.2em] mb-6 bg-amber-500/10">Повышение квалификации — 108 ч.</span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif mb-6 leading-[1.15]">
+                    Управление <br>
+                    <span class="gold-text">образовательными проектами</span>
+                </h1>
+                <p class="text-lg text-gray-400 mb-10 max-w-xl leading-relaxed">
+                    Программа разработана на основе международных стандартов проектного менеджмента и лучших образовательных практик Республики Казахстан.
+                </p>
+                <div class="flex flex-wrap gap-5">
+                    <a href="#program" class="bg-gold text-black px-8 py-4 rounded-xl font-black uppercase tracking-widest text-sm flex items-center gap-2 hover:scale-105 transition-transform shadow-lg shadow-amber-500/20">
+                        Программа <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="Программа Управление образовательными проектами апрель 26.pdf" download="Программа_Деловые_Финансы.pdf" class="border border-white/20 px-8 py-4 rounded-xl font-bold text-sm flex items-center gap-2 hover:bg-white/5 transition-colors">
+                        Скачать план <i data-lucide="download" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="md:col-span-2 relative hidden md:block">
+                <div class="absolute -inset-12 bg-amber-500/20 blur-[120px] rounded-full"></div>
+                <div class="relative card-glass p-10 rounded-[2.5rem] border-amber-500/20">
+                    <div class="grid grid-cols-2 gap-8 text-center">
+                        <div class="space-y-1">
+                            <div class="text-4xl font-bold gold-text">108</div>
+                            <div class="text-[9px] uppercase tracking-[0.2em] text-gray-500 font-bold">Часов</div>
+                        </div>
+                        <div class="space-y-1">
+                            <div class="text-4xl font-bold gold-text">24/7</div>
+                            <div class="text-[9px] uppercase tracking-[0.2em] text-gray-500 font-bold">Доступ</div>
+                        </div>
+                        <div class="space-y-1">
+                            <div class="text-xl font-bold gold-text leading-tight mt-2">РУС / КАЗ</div>
+                            <div class="text-[9px] uppercase tracking-[0.2em] text-gray-500 font-bold">Язык обучения</div>
+                        </div>
+                        <div class="space-y-1">
+                            <div class="text-xl font-bold gold-text leading-tight mt-2 uppercase">Очно / Онлайн</div>
+                            <div class="text-[9px] uppercase tracking-[0.2em] text-gray-500 font-bold">Формат обучения</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О курсе (About) -->
+    <section id="about" class="py-32 bg-black">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-20 text-center">
+                <h2 class="text-4xl font-serif mb-4">Преимущества обучения</h2>
+                <div class="h-1 w-24 bg-gold mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="card-glass p-10 rounded-3xl">
+                    <div class="w-14 h-14 bg-amber-500/10 rounded-2xl flex items-center justify-center mb-8">
+                        <i data-lucide="globe" class="text-amber-500 w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Международный опыт</h3>
+                    <p class="text-gray-400 leading-relaxed text-sm">Интеграция глобальных методологий проектного управления, адаптированных под реалии современной школы.</p>
+                </div>
+                <div class="card-glass p-10 rounded-3xl">
+                    <div class="w-14 h-14 bg-amber-500/10 rounded-2xl flex items-center justify-center mb-8">
+                        <i data-lucide="award" class="text-amber-500 w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Лучшие практики РК</h3>
+                    <p class="text-gray-400 leading-relaxed text-sm">Курс опирается на успешные кейсы инновационных школ Казахстана и передовой педагогический опыт.</p>
+                </div>
+                <div class="card-glass p-10 rounded-3xl">
+                    <div class="w-14 h-14 bg-amber-500/10 rounded-2xl flex items-center justify-center mb-8">
+                        <i data-lucide="shield-check" class="text-amber-500 w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Легитимность</h3>
+                    <p class="text-gray-400 leading-relaxed text-sm">Учебный центр «Деловые Финансы» обеспечивает полное соответствие программ современным требованиям системы образования.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Тематический план -->
+    <section id="program" class="py-32 bg-[#0d0d0d]">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-serif mb-6 text-white">Учебный план</h2>
+                <p class="text-gray-400 text-lg">Профессиональные модули на основе экспертных методик</p>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Модули -->
+                <details class="group card-glass rounded-2xl overflow-hidden" open>
+                    <summary class="p-8 cursor-pointer flex justify-between items-center hover:bg-white/5 transition-colors">
+                        <span class="text-xl font-semibold flex items-center gap-6">
+                            <span class="text-amber-500 font-serif text-2xl">01</span> 
+                            Современные тренды в образовании
+                        </span>
+                        <i data-lucide="chevron-down" class="group-open:rotate-180 transition-transform text-amber-500"></i>
+                    </summary>
+                    <div class="p-8 pt-0 border-t border-white/5 bg-black/20 text-gray-400 space-y-3 leading-relaxed">
+                        <p>• Глобальные вызовы и приоритетные направления развития образования</p>
+                        <p>• Развитие профессиональных компетенций современного педагога</p>
+                        <p>• Формирование функциональной грамотности и 4К-компетенций (критическое мышление, креативность, коллаборация, коммуникация)</p>
+                        <div class="flex items-center gap-2 text-amber-500/80 text-[10px] font-black uppercase tracking-widest mt-6">
+                            <i data-lucide="clock" class="w-4 h-4 text-amber-500"></i> 12 академических часов
+                        </div>
+                    </div>
+                </details>
+
+                <details class="group card-glass rounded-2xl overflow-hidden">
+                    <summary class="p-8 cursor-pointer flex justify-between items-center hover:bg-white/5 transition-colors">
+                        <span class="text-xl font-semibold flex items-center gap-6">
+                            <span class="text-amber-500 font-serif text-2xl">02</span> 
+                            Методология проектного обучения
+                        </span>
+                        <i data-lucide="chevron-down" class="group-open:rotate-180 transition-transform text-amber-500"></i>
+                    </summary>
+                    <div class="p-8 pt-0 border-t border-white/5 bg-black/20 text-gray-400 space-y-3">
+                        <p>• Международные стандарты управления проектами в социальной сфере</p>
+                        <p>• STEM, STEAM и STREAM технологии: от идеи до реализации</p>
+                        <p>• Инструменты оценки и мониторинга эффективности образовательных проектов</p>
+                        <div class="flex items-center gap-2 text-amber-500/80 text-[10px] font-black uppercase tracking-widest mt-6">
+                            <i data-lucide="clock" class="w-4 h-4 text-amber-500"></i> 18 академических часов
+                        </div>
+                    </div>
+                </details>
+
+                <!-- Итог с кнопкой -->
+                <div class="p-8 bg-gold/5 border-2 border-gold/40 rounded-2xl flex flex-col md:flex-row justify-between items-start md:items-center gap-6 shadow-xl shadow-gold/5">
+                    <div>
+                        <span class="text-gold font-black uppercase tracking-[0.2em] text-[10px]">Завершение курса</span>
+                        <h4 class="text-xl font-bold text-white mt-1 uppercase">Итоговая аттестация</h4>
+                        <p class="text-gray-400 mt-1 text-sm">Защита авторского проекта по международным стандартам</p>
+                    </div>
+                    <div class="flex flex-col items-end gap-2">
+                        <div class="text-4xl font-serif text-gold border-l-2 border-gold/20 pl-6 hidden md:block leading-none">
+                            108 ч.
+                        </div>
+                        <a href="Программа Управление образовательными проектами апрель 26.pdf" download class="text-[10px] font-black uppercase tracking-widest text-amber-500/70 hover:text-amber-500 transition-colors flex items-center gap-2">
+                            Скачать полную программу <i data-lucide="file-text" class="w-3 h-3"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция контактов -->
+    <section id="contacts" class="py-32 bg-black relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="mb-20">
+                <h2 class="text-5xl font-serif mb-6">Связаться с <span class="gold-text">нами</span></h2>
+                <p class="text-gray-400 text-lg max-w-2xl">Мы всегда готовы ответить на ваши вопросы и помочь с регистрацией на курс.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                <div class="space-y-10">
+                    <!-- Телефон -->
+                    <a href="tel:+77757426601" class="flex items-center gap-6 group p-6 rounded-3xl hover:bg-white/5 transition-all">
+                        <div class="w-16 h-16 bg-amber-500/10 rounded-2xl flex items-center justify-center text-amber-500 group-hover:scale-110 transition-transform">
+                            <i data-lucide="phone" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <span class="text-[10px] uppercase tracking-widest text-gray-500 font-black">Телефон для справок</span>
+                            <p class="text-2xl font-bold group-hover:text-amber-500 transition-colors">+7 (775) 742-66-01</p>
+                        </div>
+                    </a>
+
+                    <!-- Почта -->
+                    <a href="mailto:delfinans1@mail.ru" class="flex items-center gap-6 group p-6 rounded-3xl hover:bg-white/5 transition-all">
+                        <div class="w-16 h-16 bg-amber-500/10 rounded-2xl flex items-center justify-center text-amber-500 group-hover:scale-110 transition-transform">
+                            <i data-lucide="mail" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <span class="text-[10px] uppercase tracking-widest text-gray-500 font-black">Электронная почта</span>
+                            <p class="text-2xl font-bold group-hover:text-amber-500 transition-colors">delfinans1@mail.ru</p>
+                        </div>
+                    </a>
+
+                    <!-- Адрес -->
+                    <div class="flex items-center gap-6 p-6 rounded-3xl">
+                        <div class="w-16 h-16 bg-amber-500/10 rounded-2xl flex items-center justify-center text-amber-500">
+                            <i data-lucide="map-pin" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <span class="text-[10px] uppercase tracking-widest text-gray-500 font-black">Адрес офиса</span>
+                            <p class="text-2xl font-bold">г. Астана, Республика Казахстан</p>
+                        </div>
+                    </div>
+
+                    <!-- Карта (заглушка) -->
+                    <div class="w-full h-64 rounded-[2rem] overflow-hidden border border-white/10 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d160161.05055052345!2d71.30948925439975!3d51.128441113543165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x424580c47db54609%3A0x97f9148dddb19157!2z0JDRgdGC0LDQvdCwIDAxMDAwMCwg0JrQsNC30LDRhdGB0YLQsNC9!5e0!3m2!1sru!2sde!4v1711234567890!5m2!1sru!2sde" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <!-- Форма обратной связи -->
+                <div class="card-glass p-10 md:p-12 rounded-[3rem]">
+                    <h3 class="text-2xl font-bold mb-8">Оставьте заявку</h3>
+                    <form class="space-y-6">
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase font-black text-gray-500 ml-4 tracking-widest">Ваше имя</label>
+                            <input type="text" placeholder="Иван Иванов" class="w-full bg-white/5 border border-white/10 p-5 rounded-2xl focus:outline-none focus:border-amber-500/50 transition-colors">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase font-black text-gray-500 ml-4 tracking-widest">Телефон</label>
+                            <input type="tel" placeholder="+7 (___) ___-__-__" class="w-full bg-white/5 border border-white/10 p-5 rounded-2xl focus:outline-none focus:border-amber-500/50 transition-colors">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase font-black text-gray-500 ml-4 tracking-widest">Комментарий</label>
+                            <textarea rows="4" placeholder="Интересует обучение для группы педагогов..." class="w-full bg-white/5 border border-white/10 p-5 rounded-2xl focus:outline-none focus:border-amber-500/50 transition-colors"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gold text-black font-black uppercase tracking-widest p-6 rounded-2xl hover:opacity-90 transition-all shadow-xl shadow-amber-500/10 active:scale-[0.98]">
+                            Отправить данные
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 bg-[#050505] border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex flex-col items-center gap-6 mb-12">
+                <div class="flex items-center gap-3">
+                    <img src="логотип.png" alt="Logo" class="h-12 w-auto opacity-80">
+                    <div class="text-left">
+                        <h4 class="text-lg font-serif gold-text uppercase leading-none">Деловые</h4>
+                        <h4 class="text-lg font-serif gold-text uppercase leading-none mt-1">Финансы</h4>
+                    </div>
+                </div>
+                <p class="text-[9px] text-gray-500 uppercase tracking-[0.4em] font-bold">Институт повышения квалификации</p>
+            </div>
+            
+            <nav class="flex justify-center gap-10 text-gray-500 mb-12 text-[10px] font-black uppercase tracking-[0.2em]">
+                <a href="#top" class="hover:text-amber-500 transition-colors">Главная</a>
+                <a href="#about" class="hover:text-amber-500 transition-colors">О курсе</a>
+                <a href="#program" class="hover:text-amber-500 transition-colors">Программа</a>
+                <a href="#contacts" class="hover:text-amber-500 transition-colors">Контакты</a>
+            </nav>
+
+            <div class="text-xs text-gray-600 border-t border-white/5 pt-10">
+                <p>© 2026 ТОО «Деловые Финансы». БИН 120640008467. Все права защищены.</p>
+                <p class="mt-2 text-[10px] uppercase tracking-widest">Астана, Республика Казахстан</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Функционал кнопки "Наверх"
+        const backToTop = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        // Анимация при скролле
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-12');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.card-glass, details, h2, #contacts > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-12', 'ease-out');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
